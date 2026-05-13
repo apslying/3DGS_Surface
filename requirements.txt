@@ -1,0 +1,20 @@
+# Core Deep Learning & Math
+torch
+numpy
+
+# Image Processing & Visualization
+Pillow
+imageio
+matplotlib
+scikit-image
+
+# Data Handling & Utilities
+plyfile
+alphashape
+gudhi
+gmsh
+tqdm
+
+# 3D Graphics & Camera Utilities
+# Note: Pytorch3D installation used conda
+# pytorch3d

@@ -1,0 +1,7 @@
+add bonsai_every10.ply
+van der waals diagram protein
+
+denoise problem - lose detail (but why gassians chose to rep it from so far away? bc thats the way it can affect a small number a views [directly on but not affect sideview])
+
+python3 ./ply_alphashape_visualize.py bonsai_denoised.ply --alpha 0.1
+python3 ./ply_alphashape_visualize.py bonsai_denoised.ply --mode anisotropic --alpha 2.0 
